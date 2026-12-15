@@ -1,6 +1,6 @@
 cask "luce" do
-  version "0.1.10"
-  sha256 "9331852273a7d460b6f02f06081902f2cfff6fb7a4588aeed87aafb1ddc43b63"
+  version "0.1.11"
+  sha256 "62782ed08f6f8418a1f162ad037c63fa92ea2908a21da10b2b369a0f37a774b6"
 
   url "https://github.com/beyond009/luce-player/releases/download/v#{version}/Luce-#{version}.dmg"
   name "Luce"
