@@ -1,6 +1,6 @@
 cask "prisjam" do
-  version "0.1.5"
-  sha256 "230fee93428adcaad978533da08e2a18cc9b976510617b3cbf62b2d56eb7ec4c"
+  version "0.1.6"
+  sha256 "f03421670da583cdc0c26b940377a8dd8c1b35c1e0f567d9b3011a2353973c78"
 
   url "https://github.com/beyond009/prisjam/releases/download/v#{version}/Prisjam-macos-arm64.zip"
   name "Prisjam"
